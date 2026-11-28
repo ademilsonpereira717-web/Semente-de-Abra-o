@@ -1,6 +1,7 @@
 /* ===== Igreja Cristã Semente de Abraão Renovada =====
    Paleta derivada do logo: azul royal, dourado da chama,
-   marrom da capa do livro, creme do pergaminho.            */
+   marrom da capa do livro, creme do pergaminho.
+   Acrescidas as cores oficiais das redes sociais.        */
 :root {
   --azul: #003da5;
   --azul-vivo: #0a4fd6;
@@ -21,6 +22,14 @@
   --borda: #e5dcc8;
   --verde: #0f7a41;
   --verde-escuro: #0c6636;
+  --yt: #e62117;
+  --yt-soft: rgba(230, 33, 23, .12);
+  --ig: #dd2a7b;
+  --ig-soft: rgba(221, 42, 123, .12);
+  --fb: #1877f2;
+  --fb-soft: rgba(24, 119, 242, .12);
+  --wa: #0f7a41;
+  --wa-soft: rgba(15, 122, 65, .12);
   --erro: #b42318;
   --ok: #1a7a4d;
   --sombra: 0 18px 40px rgba(0, 43, 107, .12);
@@ -50,6 +59,16 @@ h1, h2, h3, h4, blockquote {
 }
 .container { width: min(1140px, 92%); margin: 0 auto; }
 .svg-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* ===== Logo real com fallback vetorial automático ===== */
+.logo-slot { position: relative; display: block; flex: none; }
+.logo-slot img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.logo-slot .logo-fallback { display: none; width: 100%; height: 100%; }
+.logo-slot.sem-img img { display: none; }
+.logo-slot.sem-img .logo-fallback { display: block; }
+.brand-emblem { width: 46px; height: 53px; }
+.hero-emblem { width: 232px; height: 266px; filter: drop-shadow(0 22px 34px rgba(0, 0, 0, .35)); animation: floaty 7s ease-in-out infinite; }
+.footer-emblem { width: 44px; height: 50px; }
 
 /* ===== Barra de rolagem na linguagem do site ===== */
 html { scrollbar-color: var(--azul) var(--azul-claro); scrollbar-width: thin; }
@@ -82,13 +101,12 @@ html { scrollbar-color: var(--azul) var(--azul-claro); scrollbar-width: thin; }
 .site-header.scrolled { box-shadow: 0 8px 26px rgba(0, 43, 107, .12); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: var(--header-h); gap: 20px; }
 .brand { display: flex; align-items: center; gap: 12px; }
-.brand-emblem { width: 46px; height: auto; flex: none; display: block; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
 .brand-text strong { font-family: var(--serif); font-size: 1.15rem; letter-spacing: .01em; color: var(--azul-escuro); }
 .brand-text small { font-size: .66rem; color: var(--dourado-escuro); letter-spacing: .22em; text-transform: uppercase; font-weight: 800; margin-top: 3px; }
-.menu { display: flex; align-items: center; gap: 22px; }
+.menu { display: flex; align-items: center; gap: 20px; }
 .menu > a:not(.btn) {
-  position: relative; font-size: .88rem; font-weight: 600;
+  position: relative; font-size: .86rem; font-weight: 600;
   color: var(--azul-escuro); padding: 6px 0; transition: color .2s;
 }
 .menu > a:not(.btn)::after {
@@ -200,11 +218,6 @@ html { scrollbar-color: var(--azul) var(--azul-claro); scrollbar-width: thin; }
   filter: blur(12px); animation: breathe 6s ease-in-out infinite;
 }
 @keyframes breathe { 0%, 100% { transform: scale(1); opacity: .8; } 50% { transform: scale(1.12); opacity: 1; } }
-.hero-emblem {
-  position: relative; width: 210px; height: auto; display: block;
-  filter: drop-shadow(0 22px 34px rgba(0, 0, 0, .35));
-  animation: floaty 7s ease-in-out infinite;
-}
 @keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 .next-service {
   width: min(100%, 340px); padding: 22px 26px; display: grid; gap: 4px;
@@ -370,6 +383,37 @@ html { scrollbar-color: var(--azul) var(--azul-claro); scrollbar-width: thin; }
 .communion-banner strong { color: var(--dourado-claro); }
 .communion-banner .btn { flex: none; }
 
+/* ===== Redes sociais ===== */
+.redes-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.rede-card {
+  --rede: var(--azul); --rede-soft: var(--azul-claro);
+  position: relative; overflow: hidden; display: flex; flex-direction: column;
+  align-items: flex-start; gap: 10px; min-height: 224px; padding: 26px 24px;
+  background: var(--branco); border: 1px solid var(--borda); border-radius: 16px;
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+.rede-card::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: var(--rede); opacity: .9;
+}
+.rede-card:hover { transform: translateY(-5px); border-color: var(--rede); box-shadow: 0 18px 40px var(--rede-soft); }
+.rede-card[data-rede="youtube"] { --rede: var(--yt); --rede-soft: var(--yt-soft); }
+.rede-card[data-rede="instagram"] { --rede: var(--ig); --rede-soft: var(--ig-soft); }
+.rede-card[data-rede="facebook"] { --rede: var(--fb); --rede-soft: var(--fb-soft); }
+.rede-card[data-rede="whatsapp"] { --rede: var(--wa); --rede-soft: var(--wa-soft); }
+.rede-ico {
+  width: 52px; height: 52px; display: grid; place-items: center;
+  color: var(--rede); background: var(--rede-soft); border-radius: 14px;
+}
+.rede-ico svg { width: 26px; height: 26px; }
+.rede-card[data-rede="instagram"] .rede-ico {
+  background: linear-gradient(45deg, #f58529, #dd2a7b 55%, #8134af); color: #fff;
+}
+.rede-nome { font-family: var(--serif); font-size: 1.4rem; font-weight: 700; color: var(--azul-escuro); line-height: 1.1; }
+.rede-desc { font-size: .9rem; color: var(--cinza); line-height: 1.55; }
+.rede-cta { margin-top: auto; font-size: .82rem; font-weight: 800; letter-spacing: .04em; color: var(--rede); }
+.rede-card:hover .rede-cta { text-decoration: underline; }
+
 /* ===== Ministérios ===== */
 .ministries-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .ministry {
@@ -454,7 +498,6 @@ html { scrollbar-color: var(--azul) var(--azul-claro); scrollbar-width: thin; }
 .site-footer { padding: 56px 0 28px; color: rgba(255, 255, 255, .7); background: var(--azul-noite); font-size: .88rem; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr .7fr .7fr 1fr; gap: 44px; padding-bottom: 38px; }
 .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-.footer-brand svg { width: 44px; height: auto; flex: none; display: block; }
 .footer-brand strong { color: #fff; font-family: var(--serif); font-size: 1.02rem; line-height: 1.25; }
 .footer-grid p { margin: 0 0 10px; color: rgba(255, 255, 255, .66); }
 .footer-grid h4 { margin: 0 0 14px; color: var(--dourado-claro); font-family: var(--sans); font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 800; }
@@ -462,7 +505,7 @@ html { scrollbar-color: var(--azul) var(--azul-claro); scrollbar-width: thin; }
 .footer-links li { margin-bottom: 8px; }
 .footer-links a, .footer-grid a { color: rgba(255, 255, 255, .74); transition: color .2s; }
 .footer-links a:hover, .footer-grid a:hover { color: var(--dourado-claro); }
-.social-icons { display: flex; gap: 12px; margin-top: 14px; }
+.social-icons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 .social-icons a {
   width: 42px; height: 42px; display: grid; place-items: center; color: var(--dourado-claro);
   background: rgba(255, 255, 255, .06); border: 1.5px solid rgba(212, 160, 23, .55);
@@ -470,6 +513,10 @@ html { scrollbar-color: var(--azul) var(--azul-claro); scrollbar-width: thin; }
 }
 .social-icons a svg { width: 19px; height: 19px; }
 .social-icons a:hover { color: var(--azul-escuro); background: var(--dourado); border-color: var(--dourado); transform: translateY(-3px); }
+.social-icons a[data-rede="youtube"]:hover { background: var(--yt); border-color: var(--yt); color: #fff; }
+.social-icons a[data-rede="instagram"]:hover { background: linear-gradient(45deg, #f58529, #dd2a7b 55%, #8134af); border-color: #dd2a7b; color: #fff; }
+.social-icons a[data-rede="facebook"]:hover { background: var(--fb); border-color: var(--fb); color: #fff; }
+.social-icons a[data-rede="whatsapp"]:hover { background: var(--wa); border-color: var(--wa); color: #fff; }
 .footer-bottom {
   display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px;
   padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, .12);
@@ -511,13 +558,18 @@ html { scrollbar-color: var(--azul) var(--azul-claro); scrollbar-width: thin; }
 }
 
 /* ===== Responsivo ===== */
+@media (max-width: 1180px) {
+  .menu { gap: 14px; }
+  .menu > a:not(.btn) { font-size: .8rem; }
+}
 @media (max-width: 1024px) {
   .hero-grid { grid-template-columns: 1fr; gap: 44px; padding: 64px 0 92px; }
   .hero-content { max-width: 720px; }
   .hero-panel { flex-direction: row; justify-content: center; gap: 30px; flex-wrap: wrap; }
-  .hero-emblem { width: 160px; }
+  .hero-emblem { width: 176px; height: 202px; }
   .values-grid { grid-template-columns: repeat(2, 1fr); }
   .ministries-grid { grid-template-columns: repeat(2, 1fr); }
+  .redes-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1.2fr 1fr; }
   .visit-grid { grid-template-columns: 1fr; gap: 40px; }
   .visit-steps { position: static; }
@@ -536,19 +588,20 @@ html { scrollbar-color: var(--azul) var(--azul-claro); scrollbar-width: thin; }
     max-height: calc(100vh - var(--header-h)); overflow-y: auto;
   }
   .menu.aberto { display: flex; }
-  .menu > a:not(.btn) { padding: 13px 8px; border-bottom: 1px solid var(--borda); }
+  .menu > a:not(.btn) { padding: 13px 8px; border-bottom: 1px solid var(--borda); font-size: .92rem; }
   .menu > a:not(.btn)::after { display: none; }
   .btn-nav { margin-top: 12px; text-align: center; }
   .section { padding: 72px 0; }
   .hero h1 { font-size: clamp(2.5rem, 9vw, 3.4rem); }
-  .cards, .values-grid, .ministries-grid { grid-template-columns: 1fr; }
+  .cards, .values-grid, .ministries-grid, .redes-grid { grid-template-columns: 1fr; }
+  .rede-card { min-height: 0; }
   .communion-banner { flex-direction: column; align-items: flex-start; padding: 30px 26px; }
   .about-card { padding: 38px 26px 30px; }
   .contact-form { padding: 26px 20px; }
   .map-wrap iframe { height: 300px; }
   .footer-grid { grid-template-columns: 1fr; gap: 32px; }
   .hero-panel { flex-direction: column; align-items: center; gap: 24px; text-align: center; }
-  .hero-emblem { width: 150px; }
+  .hero-emblem { width: 168px; height: 193px; }
   .footer-bottom { flex-direction: column; }
   .whatsapp-float { width: 52px; height: 52px; right: 16px; bottom: 16px; }
   .whatsapp-float svg { width: 27px; height: 27px; }

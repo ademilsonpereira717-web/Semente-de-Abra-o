@@ -10,7 +10,9 @@
 <meta property="og:title" content="Igreja Cristã Semente de Abraão Renovada">
 <meta property="og:description" content="Semente de fé, raiz em Cristo. Venha viver a comunhão com Deus e com o próximo. Domingos 08h · Quartas e Sextas 19h30.">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="logo.png">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -41,7 +43,7 @@
 </head>
 <body>
 
-<!-- ===== Definições SVG compartilhadas (emblema recriado em vetor) ===== -->
+<!-- ===== Definições SVG (emblema vetorial = fallback automático do logo real) ===== -->
 <svg class="svg-defs" aria-hidden="true" focusable="false">
   <defs>
     <radialGradient id="gGold" cx="50%" cy="36%" r="78%">
@@ -82,11 +84,14 @@
 
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<!-- ===== Cabeçalho ===== -->
+<!-- ===== Cabeçalho (logo real: logo.png / logo.jpg / logo.jpeg / logo.webp) ===== -->
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="#inicio" aria-label="Igreja Cristã Semente de Abraão Renovada — início">
-      <svg class="brand-emblem" viewBox="0 0 220 252" aria-hidden="true"><use href="#emblem"/></svg>
+      <span class="logo-slot brand-emblem" data-logo>
+        <img src="logo.png" alt="" data-logo-img>
+        <svg class="logo-fallback" viewBox="0 0 220 252" aria-hidden="true"><use href="#emblem"/></svg>
+      </span>
       <span class="brand-text">
         <strong>Igreja Cristã Semente de Abraão</strong>
         <small>Renovada</small>
@@ -101,6 +106,7 @@
       <a href="#valores">Valores</a>
       <a href="#cultos">Cultos</a>
       <a href="#ministerios">Ministérios</a>
+      <a href="#redes">Redes</a>
       <a href="#visita">Sua visita</a>
       <a href="#contato">Contato</a>
       <a class="btn btn-primary btn-nav" href="https://wa.me/5511997997482?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20igreja." target="_blank" rel="noopener">Fale conosco</a>
@@ -110,7 +116,7 @@
 
 <main id="conteudo">
 
-<!-- ===== Hero ===== -->
+<!-- ===== Hero (imagem real do logo em destaque) ===== -->
 <section class="hero" id="inicio">
   <div class="hero-art" data-parallax="0.10" aria-hidden="true"></div>
   <div class="hero-rays" aria-hidden="true"></div>
@@ -145,7 +151,10 @@
     <div class="hero-panel reveal" style="--d:.2s">
       <div class="hero-emblem-wrap" data-parallax="-0.05">
         <div class="hero-glow" aria-hidden="true"></div>
-        <svg class="hero-emblem" viewBox="0 0 220 252" role="img" aria-label="Emblema da Igreja Cristã Semente de Abraão Renovada: pomba com chama sobre a Bíblia aberta"><use href="#emblem"/></svg>
+        <span class="logo-slot hero-emblem" data-logo>
+          <img src="logo.png" alt="Logo da Igreja Cristã Semente de Abraão Renovada: pomba com chama sobre a Bíblia aberta" data-logo-img>
+          <svg class="logo-fallback" viewBox="0 0 220 252" role="img" aria-label="Emblema da Igreja Cristã Semente de Abraão Renovada"><use href="#emblem"/></svg>
+        </span>
       </div>
       <div class="next-service" role="status">
         <span class="next-label">Próximo culto</span>
@@ -300,6 +309,45 @@
         <p>Celebramos juntos, em memória do sacrifício de Cristo, a comunhão da igreja. Próxima celebração: <strong id="communion-date">—</strong>.</p>
       </div>
       <a class="btn btn-primary" href="https://wa.me/5511997997482?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Santa%20Ceia." target="_blank" rel="noopener">Saiba mais</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Redes sociais =====
+     PARA USAR OS PERFIS OFICIAIS: troque os href dos 4 cards abaixo
+     e os ícones do rodapé pelos links reais da igreja.            -->
+<section class="section section-alt" id="redes">
+  <div class="container">
+    <div class="section-heading reveal">
+      <p class="section-label">Acompanhe nossas redes sociais</p>
+      <h2>Estamos onde você está</h2>
+      <p>Cultos, mensagens, avisos e bastidores da nossa comunidade, durante a semana inteira.</p>
+    </div>
+    <div class="redes-grid">
+      <a class="rede-card reveal" data-rede="youtube" href="https://www.youtube.com/results?search_query=Igreja+Crist%C3%A3+Semente+de+Abra%C3%A3o+Renovada" target="_blank" rel="noopener">
+        <span class="rede-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.8-.5-5.6c-.3-1-1.1-1.8-2.1-2.1C18.6 3.8 12 3.8 12 3.8s-6.6 0-8.4.5c-1 .3-1.8 1.1-2.1 2.1C1 8.2 1 12 1 12s0 3.8.5 5.6c.3 1 1.1 1.8 2.1 2.1 1.8.5 8.4.5 8.4.5s6.6 0 8.4-.5c1-.3 1.8-1.1 2.1-2.1.5-1.8.5-5.6.5-5.6zM9.8 15.5V8.5l6.2 3.5-6.2 3.5z"/></svg></span>
+        <span class="rede-nome">YouTube</span>
+        <span class="rede-desc">Cultos, mensagens e louvor em vídeo, para assistir quando quiser.</span>
+        <span class="rede-cta">Inscreva-se <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="rede-card reveal" data-rede="instagram" href="https://www.instagram.com/explore/search/keyword/?q=Igreja%20Crist%C3%A3%20Semente%20de%20Abra%C3%A3o%20Renovada" target="_blank" rel="noopener" style="--d:.07s">
+        <span class="rede-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rede-nome">Instagram</span>
+        <span class="rede-desc">Avisos, bastidores e momentos da nossa família em Cristo.</span>
+        <span class="rede-cta">Siga-nos <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="rede-card reveal" data-rede="facebook" href="https://www.facebook.com/search/top?q=Igreja%20Crist%C3%A3%20Semente%20de%20Abra%C3%A3o%20Renovada" target="_blank" rel="noopener" style="--d:.14s">
+        <span class="rede-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7h-2.5V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></span>
+        <span class="rede-nome">Facebook</span>
+        <span class="rede-desc">Eventos, transmissões e comunidade reunida em um só lugar.</span>
+        <span class="rede-cta">Curta a página <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="rede-card reveal" data-rede="whatsapp" href="https://wa.me/5511997997482?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20igreja." target="_blank" rel="noopener" style="--d:.21s">
+        <span class="rede-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a13 13 0 0 1-5.9-5.2c-.4-.7-.8-1.6-.8-2.4 0-.8.4-1.2.6-1.4.2-.2.4-.3.6-.3h.4c.2 0 .4 0 .5.4l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.1.1.5-.1 1z"/></svg></span>
+        <span class="rede-nome">WhatsApp</span>
+        <span class="rede-desc">Fale direto com a gente: dúvidas, oração e visitas.</span>
+        <span class="rede-cta">Conversar <span aria-hidden="true">→</span></span>
+      </a>
     </div>
   </div>
 </section>
@@ -467,18 +515,24 @@
 </section>
 </main>
 
-<!-- ===== Rodapé ===== -->
+<!-- ===== Rodapé (logo real + redes sociais) ===== -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <svg viewBox="0 0 220 252" aria-hidden="true"><use href="#emblem"/></svg>
+          <span class="logo-slot footer-emblem" data-logo>
+            <img src="logo.png" alt="" data-logo-img>
+            <svg class="logo-fallback" viewBox="0 0 220 252" aria-hidden="true"><use href="#emblem"/></svg>
+          </span>
           <strong>Igreja Cristã<br>Semente de Abraão Renovada</strong>
         </div>
         <p>Plantando fé, colhendo promessas. Uma comunidade que acolhe e caminha junto.</p>
         <div class="social-icons">
-          <a href="https://wa.me/5511997997482" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a13 13 0 0 1-5.9-5.2c-.4-.7-.8-1.6-.8-2.4 0-.8.4-1.2.6-1.4.2-.2.4-.3.6-.3h.4c.2 0 .4 0 .5.4l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.1.1.5-.1 1z"/></svg></a>
+          <a href="https://www.youtube.com/results?search_query=Igreja+Crist%C3%A3+Semente+de+Abra%C3%A3o+Renovada" target="_blank" rel="noopener" data-rede="youtube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.8-.5-5.6c-.3-1-1.1-1.8-2.1-2.1C18.6 3.8 12 3.8 12 3.8s-6.6 0-8.4.5c-1 .3-1.8 1.1-2.1 2.1C1 8.2 1 12 1 12s0 3.8.5 5.6c.3 1 1.1 1.8 2.1 2.1 1.8.5 8.4.5 8.4.5s6.6 0 8.4-.5c1-.3 1.8-1.1 2.1-2.1.5-1.8.5-5.6.5-5.6zM9.8 15.5V8.5l6.2 3.5-6.2 3.5z"/></svg></a>
+          <a href="https://www.instagram.com/explore/search/keyword/?q=Igreja%20Crist%C3%A3%20Semente%20de%20Abra%C3%A3o%20Renovada" target="_blank" rel="noopener" data-rede="instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.facebook.com/search/top?q=Igreja%20Crist%C3%A3%20Semente%20de%20Abra%C3%A3o%20Renovada" target="_blank" rel="noopener" data-rede="facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7h-2.5V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="https://wa.me/5511997997482" target="_blank" rel="noopener" data-rede="whatsapp" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a13 13 0 0 1-5.9-5.2c-.4-.7-.8-1.6-.8-2.4 0-.8.4-1.2.6-1.4.2-.2.4-.3.6-.3h.4c.2 0 .4 0 .5.4l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.1.1.5-.1 1z"/></svg></a>
           <a href="mailto:ccsementedeabraao2014@gmail.com" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
           <a href="tel:+5511997997482" aria-label="Telefone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
           <a href="https://www.google.com/maps/search/?api=1&query=Rua+Fl%C3%A1vio+de+Carvalho+147+Colinas+da+Anhanguera+Santana+de+Parna%C3%ADba+SP" target="_blank" rel="noopener" aria-label="Como chegar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-7.1 7-12a7 7 0 1 0-14 0c0 4.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></a>
@@ -491,6 +545,7 @@
           <li><a href="#valores">Nossos valores</a></li>
           <li><a href="#cultos">Cultos</a></li>
           <li><a href="#ministerios">Ministérios</a></li>
+          <li><a href="#redes">Redes sociais</a></li>
           <li><a href="#visita">Sua visita</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>

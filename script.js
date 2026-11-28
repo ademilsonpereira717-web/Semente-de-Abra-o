@@ -10,6 +10,30 @@
   var IGREJA = 'Igreja Cristã Semente de Abraão Renovada';
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ===== Logo real (topo, hero e rodapé) com fallback automático =====
+     O site procura, nesta ordem: logo.png, logo.jpg, logo.jpeg, logo.webp.
+     Se nenhum existir, mostra o emblema vetorial embutido no HTML.      */
+  function initLogos() {
+    var candidates = ['logo.png', 'logo.jpg', 'logo.jpeg', 'logo.webp'];
+    document.querySelectorAll('[data-logo]').forEach(function (slot) {
+      var img = slot.querySelector('img');
+      if (!img) return;
+      var i = 0;
+      function fail() {
+        i++;
+        if (i < candidates.length) { img.src = candidates[i]; }
+        else { slot.classList.add('sem-img'); }
+      }
+      img.addEventListener('error', fail);
+      img.addEventListener('load', function () { slot.classList.add('tem-img'); });
+      if (img.complete) {
+        if (img.naturalWidth > 0) slot.classList.add('tem-img');
+        else fail();
+      }
+    });
+  }
+  initLogos();
+
   /* ===== Ano atual no rodapé ===== */
   var yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();

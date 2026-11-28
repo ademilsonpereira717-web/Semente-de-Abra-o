@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página não encontrada — Igreja Cristã Semente de Abraão Renovada</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+  :root{
+    --azul:#003da5;--azul-vivo:#0a4fd6;--azul-escuro:#002b6b;--azul-noite:#001f54;
+    --dourado:#d4a017;--dourado-claro:#f3d27a;--dourado-escuro:#8a6508;
+    --creme:#faf7ef;--verde:#0f7a41;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scrollbar-color:var(--azul) var(--creme);scrollbar-width:thin}
+  ::-webkit-scrollbar{width:12px}
+  ::-webkit-scrollbar-track{background:var(--creme)}
+  ::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--azul),var(--dourado));border-radius:8px;border:3px solid var(--creme)}
+  body{
+    min-height:100vh;display:grid;place-items:center;padding:32px 20px;
+    font-family:"Inter","Segoe UI",system-ui,Arial,sans-serif;color:#fff;
+    background:linear-gradient(160deg,var(--azul-vivo),var(--azul) 45%,var(--azul-noite));
+    position:relative;overflow:hidden;text-align:center;
+  }
+  body::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(circle at 80% 12%,rgba(212,160,23,.28),transparent 40%),
+      radial-gradient(circle at 10% 90%,rgba(212,160,23,.16),transparent 42%),
+      repeating-radial-gradient(circle at 100% 0%,transparent 0 28px,rgba(255,255,255,.03) 29px 30px);
+  }
+  body::after{
+    content:"";position:absolute;right:-160px;bottom:-240px;width:520px;height:520px;
+    border:1px solid rgba(212,160,23,.3);border-radius:50%;
+    box-shadow:0 0 0 72px rgba(212,160,23,.05),0 0 0 144px rgba(212,160,23,.03);pointer-events:none;
+  }
+  .card{position:relative;z-index:1;max-width:560px;display:grid;justify-items:center;gap:18px}
+  .emblem{width:120px;height:auto;filter:drop-shadow(0 18px 28px rgba(0,0,0,.35));animation:floaty 7s ease-in-out infinite}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  .code{
+    font-family:Georgia,"Times New Roman",serif;font-size:clamp(4rem,14vw,6.5rem);
+    line-height:1;color:var(--dourado-claro);letter-spacing:.04em;
+  }
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(1.5rem,4vw,2.1rem)}
+  p{color:rgba(255,255,255,.82);max-width:44ch;line-height:1.65}
+  .verse{font-family:Georgia,serif;font-style:italic;color:var(--dourado-claro);font-size:1.02rem}
+  .verse small{display:block;font-family:"Inter",Arial,sans-serif;font-style:normal;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-top:6px}
+  .actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:9px;
+    font-weight:700;font-size:.92rem;text-decoration:none;border:2px solid transparent;
+    transition:transform .2s,background .2s,border-color .2s;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:var(--dourado);color:var(--azul-escuro);border-color:var(--dourado)}
+  .btn-gold:hover{background:var(--dourado-claro);border-color:var(--dourado-claro)}
+  .btn-line{border-color:rgba(255,255,255,.55);color:#fff}
+  .btn-line:hover{border-color:var(--dourado-claro);background:rgba(255,255,255,.1)}
+  .btn-green{background:var(--verde);color:#fff;border-color:var(--verde)}
+  .btn-green:hover{background:#0c6636;border-color:#0c6636}
+  :focus-visible{outline:3px solid var(--dourado);outline-offset:3px;border-radius:6px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+  <main class="card">
+    <svg class="emblem" viewBox="0 0 64 64" role="img" aria-label="Emblema da igreja">
+      <rect width="64" height="64" rx="12" fill="#003da5"/>
+      <path d="M12 52 V28 A20 20 0 0 1 52 28 V52 Z" fill="#fff"/>
+      <circle cx="32" cy="31" r="15" fill="#e9b62a" stroke="#8b5a2b" stroke-width="1.5"/>
+      <path d="M32 17 C34.5 20 35 22.5 33.5 24.5 C32.5 25.8 31.5 25.8 30.5 24.5 C29 22.5 29.5 20 32 17 Z" fill="#e8720c"/>
+      <path d="M30 30 C25 27.5 20 24.5 16.5 20.5 C18.5 26 21.5 29 25 30.5 C22.5 30.5 20.5 30 18.5 29 C21 32.5 26 33.5 30 32 Z" fill="#fff" stroke="#8b5a2b" stroke-width="1.2"/>
+      <path d="M34 30 C39 27.5 44 24.5 47.5 20.5 C45.5 26 42.5 29 39 30.5 C41.5 30.5 43.5 30 45.5 29 C43 32.5 38 33.5 34 32 Z" fill="#fff" stroke="#8b5a2b" stroke-width="1.2"/>
+      <path d="M32 26 C34 26 35 28 35 30.5 C35 34 34 37.5 32 40.5 C30 37.5 29 34 29 30.5 C29 28 30 26 32 26 Z" fill="#fff" stroke="#8b5a2b" stroke-width="1.2"/>
+      <path d="M17 41 C23 38.5 29 39 32 41.5 C35 39 41 38.5 47 41 L47 49 C41 46.5 35 47 32 49.5 C29 47 23 46.5 17 49 Z" fill="#8b5a2b"/>
+      <path d="M19 40.5 C24 38.5 29.5 39 32 41 L32 47.5 C29.5 45.5 24 45 19 47 Z" fill="#fff" stroke="#8b5a2b" stroke-width="1"/>
+      <path d="M45 40.5 C40 38.5 34.5 39 32 41 L32 47.5 C34.5 45.5 40 45 45 47 Z" fill="#fff" stroke="#8b5a2b" stroke-width="1"/>
+    </svg>
+    <div class="code">404</div>
+    <h1>Esta página não foi encontrada</h1>
+    <p>O endereço pode ter mudado ou não existe mais. Mas a nossa casa continua aberta — volte ao início e encontre o que procura.</p>
+    <p class="verse">“Lâmpada para os meus pés é a tua palavra e luz para o meu caminho.”<small>Salmos 119:105</small></p>
+    <div class="actions">
+      <a class="btn btn-gold" id="home-link" href="/">Voltar ao início</a>
+      <a class="btn btn-line" id="cultos-link" href="/#cultos">Ver horários</a>
+      <a class="btn btn-green" href="https://wa.me/5511997997482?text=Ol%C3%A1!%20N%C3%A3o%20encontrei%20uma%20p%C3%A1gina%20no%20site." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var parts = location.pathname.split('/').filter(Boolean);
+      var base = (location.hostname.endsWith('github.io') && parts.length) ? '/' + parts[0] + '/' : '/';
+      document.getElementById('home-link').href = base;
+      document.getElementById('cultos-link').href = base + '#cultos';
+    })();
+  </script>
+</body>
+</html>
